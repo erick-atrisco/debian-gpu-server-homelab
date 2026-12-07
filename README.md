@@ -4,7 +4,6 @@ A self-hosted headless Debian 13 compute/AI server paired with network-wide DNS 
 
 ## Architecture & Hardware
 - **Headless Compute / AI Server (`debian1`):** Debian 13 Linux equipped with an **NVIDIA RTX 3060 Ti (8GB VRAM)** running containerized GPU workloads (`auto_clipper.py`, FFmpeg NVENC, OpenCV) and local AI/compute services.
-- **Network-Wide DNS (AdGuard Home):** Local DNS filtering, custom rewrites, and query logging across LAN devices.
 - **Zero-Trust Hybrid Mesh (Tailscale / WireGuard):** Connects workstations, `debian1`, and a zero-inbound-port AWS EC2 VPC subnet router (`172.31.0.0/16`) with zero public SSH ports exposed.
 
 ## Key Operations & Skills Demonstrated
